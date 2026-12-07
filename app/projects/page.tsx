@@ -22,13 +22,13 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <main className="wrap">
-      <section>
-        <p className="eyebrow">Projects</p>
+      <section style={{ marginTop: "6rem", textAlign: "center" }}>
         <h1 style={{ fontSize: "clamp(2rem, 4vw, 2.6rem)" }}>Things I&apos;ve built</h1>
-        <p className="prose">
+        <p>
           A mix of research and personal work, mostly around systems programming, machine learning,
-          and high-performance computing. Write-ups for some of these live on the{" "}
-          <a href="/blog/">blog</a>.
+          and high-performance computing.
+          <br />
+          Write-ups for some of these live on the <a href="/blog/">blog</a>.
         </p>
       </section>
 

@@ -15,7 +15,7 @@ function isCurrent(pathname: string, href: string) {
   return pathname.startsWith(href.replace(/\/$/, ""));
 }
 
-/** The header bar: the links centered, the theme button at the right. */
+/** The header bar: the links at the left, the theme button at the right. */
 export default function Navbar() {
   const pathname = usePathname();
 

@@ -66,6 +66,8 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none !important; }
 }
 
 body {
@@ -77,7 +79,6 @@ body {
   font-size: 1.06rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 ::selection { background: var(--accent-tint); color: var(--ink); }
@@ -91,21 +92,28 @@ a:focus-visible, button:focus-visible {
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 2rem; }
 
+/* A theme switch cross-fades the whole page, so no element fades on its own meanwhile. */
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 0.3s; }
+
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after { transition: none !important; }
+
 /* ---------------------------------------------------------------- header */
 
-/* It stays at the top, with the links centered, the theme button at the right and a line below. */
+/* It stays at the top, with the links at the left and the theme button at the right. */
 .top-bar {
   position: sticky;
   top: 0;
   z-index: 100;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   min-height: 3.5rem;
   margin-bottom: 2rem;
   padding: 0 30px;
   background: var(--paper);
-  border-bottom: 1px solid var(--rule);
 }
 
 .top-links { display: flex; gap: 1.2rem; }
@@ -114,8 +122,6 @@ a:focus-visible, button:focus-visible {
 .top-links a[aria-current="page"] { color: var(--accent); }
 
 .theme-toggle {
-  position: absolute; /* out of the row, so the links stay centered */
-  right: 30px;
   display: flex;
   padding: 0;
   border: 0;
@@ -131,7 +137,6 @@ html[data-theme-setting="dark"] .theme-toggle .icon-dark { display: block; }
 
 @media (max-width: 560px) {
   .top-bar { padding: 0 16px; }
-  .theme-toggle { right: 16px; }
 }
 
 /* ---------------------------------------------------------------- main */

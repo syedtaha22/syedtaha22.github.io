@@ -11,8 +11,17 @@ const NEXT: Record<Setting, Setting> = { system: "light", light: "dark", dark: "
 function apply(setting: Setting) {
   const root = document.documentElement;
   const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  root.classList.add("theme-switching");
   root.dataset.themeSetting = setting;
   root.dataset.theme = setting === "system" ? (systemDark ? "dark" : "light") : setting;
+  void document.body.offsetWidth; // apply the new colors while transitions are off
+  root.classList.remove("theme-switching");
+}
+
+/** Applies a setting with the page fading from the old colors to the new ones. */
+function fadeTo(setting: Setting) {
+  if (!document.startViewTransition) return apply(setting);
+  document.startViewTransition(() => apply(setting));
 }
 
 /**
@@ -24,7 +33,7 @@ export default function ThemeSwitcher() {
   useEffect(() => {
     const system = window.matchMedia("(prefers-color-scheme: dark)");
     const onChange = () => {
-      if (document.documentElement.dataset.themeSetting === "system") apply("system");
+      if (document.documentElement.dataset.themeSetting === "system") fadeTo("system");
     };
     system.addEventListener("change", onChange);
     return () => system.removeEventListener("change", onChange);
@@ -35,7 +44,7 @@ export default function ThemeSwitcher() {
     try {
       localStorage.setItem(STORAGE_KEY, next);
     } catch {}
-    apply(next);
+    fadeTo(next);
   }
 
   return (
