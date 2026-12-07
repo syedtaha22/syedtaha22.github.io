@@ -102,14 +102,14 @@ a:focus-visible, button:focus-visible {
 
 /* ---------------------------------------------------------------- header */
 
-/* It stays at the top, with the links at the left and the theme button at the right. */
+/* It stays at the top, with the links centered and the theme button at the right. */
 .top-bar {
   position: sticky;
   top: 0;
   z-index: 100;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   min-height: 3.5rem;
   margin-bottom: 2rem;
   padding: 0 30px;
@@ -122,6 +122,8 @@ a:focus-visible, button:focus-visible {
 .top-links a[aria-current="page"] { color: var(--accent); }
 
 .theme-toggle {
+  position: absolute; /* out of the row, so the links stay centered */
+  right: 30px;
   display: flex;
   padding: 0;
   border: 0;
@@ -137,6 +139,7 @@ html[data-theme-setting="dark"] .theme-toggle .icon-dark { display: block; }
 
 @media (max-width: 560px) {
   .top-bar { padding: 0 16px; }
+  .theme-toggle { right: 16px; }
 }
 
 /* ---------------------------------------------------------------- main */
