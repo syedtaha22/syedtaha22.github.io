@@ -6,8 +6,8 @@ Source for my personal website. Built with Next.js (App Router, static export) a
 
 - `app/`: routes (`/`, `/projects`, `/meridian`) and `globals.css`
 - `components/`: `Navbar`, `Tabs`, `ProjectCarousel`, `RepoList`, the chess board and other UI
-- `lib/`: project and CV data, markdown rendering, terrain background
-- `public/`: images, favicons, CV PDF and `robots.txt`
+- `lib/`: project and CV data, markdown rendering
+- `public/`: images, fonts, favicons, CV PDF and `robots.txt`
 
 ## Development
 
