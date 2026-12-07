@@ -114,6 +114,8 @@ a:focus-visible, button:focus-visible {
   margin-bottom: 2rem;
   padding: 0 30px;
   background: var(--paper);
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .top-links { display: flex; gap: 1.2rem; }
@@ -137,9 +139,9 @@ html[data-theme-setting="system"] .theme-toggle .icon-system,
 html[data-theme-setting="light"] .theme-toggle .icon-light,
 html[data-theme-setting="dark"] .theme-toggle .icon-dark { display: block; }
 
-@media (max-width: 560px) {
-  .top-bar { padding: 0 16px; }
-  .theme-toggle { right: 16px; }
+@media (max-width: 600px) {
+  .top-bar { padding: 0 15px; }
+  .theme-toggle { right: 15px; }
 }
 
 /* ---------------------------------------------------------------- main */

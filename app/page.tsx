@@ -25,7 +25,6 @@ export default function HomePage() {
     <main className="wrap">
       <section className="hero">
         <div>
-          <p className="eyebrow">Computer Science · IBA Karachi</p>
           <h1>Syed Taha</h1>
           <p className="tagline">Systems programming &amp; machine learning, close to the hardware.</p>
           <p className="prose">
