@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects - Syed Taha</title>
+    <meta
+      name="description"
+      content="Projects by Syed Taha: systems programming, machine learning, and high-performance computing, plus a live list of public GitHub repositories."
+    />
+    <meta name="author" content="Syed Taha" />
+    <meta
+      name="keywords"
+      content="Syed Taha, systems programming, RISC-V, machine learning, LLM inference, xv6, physics engine, Othello AI, IBA Karachi"
+    />
+    <link rel="canonical" href="https://syedtaha22.github.io/projects/" />
+    <meta name="google-site-verification" content="ETAhrqh-Lyn-KfOylncRrOs4x1V8XBdTXB2CVI76ByQ" />
+    <meta property="og:title" content="Projects - Syed Taha" />
+    <meta
+      property="og:description"
+      content="Systems programming, machine learning, and high-performance computing projects, plus a live GitHub repository list."
+    />
+    <meta property="og:url" content="https://syedtaha22.github.io/projects/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Projects - Syed Taha" />
+    <meta
+      name="twitter:description"
+      content="Systems programming, machine learning, and high-performance computing projects, plus a live GitHub repository list."
+    />
+
+    <link rel="icon" href="/favicons/favicon-16x16.webp" sizes="16x16" type="image/webp" />
+    <link rel="icon" href="/favicons/favicon-32x32.webp" sizes="32x32" type="image/webp" />
+    <link rel="icon" href="/favicons/favicon-48x48.webp" sizes="48x48" type="image/webp" />
+    <link rel="icon" href="/favicons/favicon-64x64.webp" sizes="64x64" type="image/webp" />
+    <link
+      rel="icon"
+      href="/favicons/android-chrome-192x192.webp"
+      sizes="192x192"
+      type="image/webp"
+    />
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.webp" />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/theme.js"></script>
+    <script src="/js/carousel.js" defer></script>
+    <script src="/js/repos.js" defer></script>
+  </head>
+  <body>
+    <header class="top-bar">
+      <nav class="top-links" aria-label="Primary">
+        <a href="/">Home</a><a aria-current="page" href="/projects/">Projects</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <button type="button" class="theme-toggle" title="Change theme" aria-label="Change theme">
+        <svg
+          class="icon-system"
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M9.173 14.83a4 4 0 1 1 5.657 -5.657"></path>
+          <path
+            d="M11.294 12.707l.174 .247a7.5 7.5 0 0 0 8.845 2.492a9 9 0 0 1 -14.671 2.914"
+          ></path>
+          <path d="M3 12h1"></path>
+          <path d="M12 3v1"></path>
+          <path d="M5.6 5.6l.7 .7"></path>
+          <path d="M3 21l18 -18"></path>
+        </svg>
+        <svg class="icon-light" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 19a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"
+          ></path>
+          <path
+            d="M18.313 16.91l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.218 -1.567l.102 .07z"
+          ></path>
+          <path
+            d="M7.007 16.993a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"
+          ></path>
+          <path
+            d="M4 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"
+          ></path>
+          <path
+            d="M21 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"
+          ></path>
+          <path
+            d="M6.213 4.81l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.217 -1.567l.102 .07z"
+          ></path>
+          <path
+            d="M19.107 4.893a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"
+          ></path>
+          <path
+            d="M12 2a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"
+          ></path>
+          <path
+            d="M12 7a5 5 0 1 1 -4.995 5.217l-.005 -.217l.005 -.217a5 5 0 0 1 4.995 -4.783z"
+          ></path>
+        </svg>
+        <svg class="icon-dark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 1.992a10 10 0 1 0 9.236 13.838c.341 -.82 -.476 -1.644 -1.298 -1.31a6.5 6.5 0 0 1 -6.864 -10.787l.077 -.08c.551 -.63 .113 -1.653 -.758 -1.653h-.266l-.068 -.006l-.06 -.002z"
+          ></path>
+        </svg>
+      </button>
+    </header>
+    <main class="wrap">
+      <section style="margin-top: 6rem; text-align: center">
+        <h1 style="font-size: clamp(2rem, 4vw, 2.6rem)">Things I've built</h1>
+        <p>
+          A mix of research and personal work, mostly around systems programming, machine learning,
+          and high-performance computing.<br />
+          Write-ups for some of these live on the
+          <a href="/blog/">blog</a>.
+        </p>
+      </section>
+      <section class="block">
+        <div class="carousel-wrap">
+          <div
+            class="project-carousel"
+            tabindex="0"
+            aria-roledescription="carousel"
+            aria-label="Selected projects"
+          >
+            <div class="carousel-track">
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">01 / 07</span>
+                  <h3>Meridian</h3>
+                  <p class="slide-meta">C++</p>
+                  <p>
+                    An optimized successor to Horizon, a chess engine I wrote back in 2024, rebuilt
+                    as a UCI engine in C++20 with bitboards and magic move generation, a pruned
+                    alpha-beta search, and a neural network evaluation trained on 38.7 million
+                    positions. It plays at about 2930 Elo on Stockfish's UCI_Elo scale at one second
+                    per move, up from about 1130 for Horizon, and searches 4.2 million nodes per
+                    second on one core.
+                  </p>
+                  <p class="links">
+                    <a href="https://lichess.org/@/ce_meridian">Play it on Lichess →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">02 / 07</span>
+                  <h3>Othello AI with MCTS and CNNs</h3>
+                  <p class="slide-meta">Python, PyTorch</p>
+                  <p>
+                    An AlphaZero-style Othello engine: Monte Carlo Tree Search guided by a CNN
+                    trained through self-play, then distilled into a smaller model for deployment.
+                    The model went from 85MB to 42.66MB (50% smaller) and became 10× faster per move
+                    (1000ms → 100ms), with a win rate over 90% against the larger baseline. Playable
+                    in the browser.
+                  </p>
+                  <p class="links">
+                    <a href="https://site-zeta-rust-98.vercel.app/playground/othello">Play it →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">03 / 07</span>
+                  <h3>OctaC</h3>
+                  <p class="slide-meta">C++, Python</p>
+                  <p>
+                    A compiler for OctaC, a statically typed, C-structured language for numerical
+                    and matrix computation, with built-in vector and matrix types and operators such
+                    as transpose and element-wise multiply. The DFA-driven lexer and the parser are
+                    done and covered by a pytest suite; semantic analysis and code generation come
+                    next.
+                  </p>
+                  <p class="links">
+                    <a href="https://github.com/Octa-C/compiler">View on GitHub →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">04 / 07</span>
+                  <h3>LLM Inference in xv6</h3>
+                  <p class="slide-meta">C, xv6 kernel</p>
+                  <p>
+                    Could a modern LLM inference engine run on a minimal educational OS? A
+                    POSIX-compliant shared-memory subsystem for the xv6 kernel caches model weights
+                    (~100MB) without redundant transfers; custom threading primitives, built from
+                    scratch, parallelize the inference engine itself. End result: 16.2 tokens/sec,
+                    up from ~7.
+                  </p>
+                  <p class="links">
+                    <a href="https://github.com/syedtaha22/xv6-llm-book">Read the book →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">05 / 07</span>
+                  <h3>Pariah: GNN-Transformer Intrusion Detection</h3>
+                  <p class="slide-meta">Python, PyTorch</p>
+                  <p>
+                    A systematization-of-knowledge study of GNN-Transformer hybrids for network
+                    intrusion detection under distribution shift: a taxonomy of graph-based
+                    detectors, a reproducible NetFlow benchmark with documented environment splits,
+                    and controlled tests of invariance objectives against tuned ERM and Group DRO.
+                    Research in progress.
+                  </p>
+                  <p class="links">
+                    <a href="https://github.com/syedtaha22/pariah">View on GitHub →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">06 / 07</span>
+                  <h3>Project GLIDE</h3>
+                  <p class="slide-meta">Python, PyTorch</p>
+                  <p>
+                    Our final year project on guidance and localization in denied environments. Can
+                    a drone carrying only a 3-axis magnetometer navigate by the Earth's magnetic
+                    field when GPS is unavailable? We are researching this in a physics-informed
+                    simulator, where a small S4D state space model pilots the drone in closed loop,
+                    and collecting our own ground surveys of the field.
+                  </p>
+                  <p class="links">
+                    <a href="https://github.com/Project-GLIDE">View on GitHub →</a>
+                  </p>
+                </div>
+              </article>
+              <article class="carousel-slide">
+                <div class="slide-text">
+                  <span class="slide-index">07 / 07</span>
+                  <h3>PiSSM</h3>
+                  <p class="slide-meta">Python, PyTorch, gRPC, FastAPI, React</p>
+                  <p>
+                    A distributed inference system for state space models that pools six Raspberry
+                    Pi 5 boards (24 GB combined memory, $1,530) into one cluster. An orchestrator
+                    tracks live workers and splits a model's layers into shards; each worker loads
+                    only its slice and passes activations to the next over gRPC. It runs Mamba-based
+                    language models that no single 4 GB board can hold, on a two-node pipeline at
+                    1.1 to 1.2x the generation latency of a single node.
+                  </p>
+                  <p class="links">
+                    <a href="https://github.com/syedtaha22/PiSSM">View on GitHub →</a>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-nav prev" type="button" aria-label="Previous project">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <button class="carousel-nav next" type="button" aria-label="Next project">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M9 18l6-6-6-6"></path>
+            </svg>
+          </button>
+          <div class="carousel-dots"></div>
+        </div>
+      </section>
+      <section class="block">
+        <p class="eyebrow">GitHub</p>
+        <h2>Public repositories</h2>
+        <p class="prose" style="margin-bottom: 1.6rem">Pulled live from the GitHub API.</p>
+        <div class="repo-controls">
+          <div class="tabs" role="tablist">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button
+              type="button"
+              role="tab"
+              class="tab is-active"
+              aria-selected="true"
+              aria-label="Active"
+              title="Active"
+              data-active="true"
+              data-icon="true"
+              data-key="active"
+            >
+              <span class="tab-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+                  ></path></svg
+              ></span>
+              <span class="tab-label">Active</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              class="tab"
+              aria-selected="false"
+              aria-label="Inactive"
+              title="Inactive"
+              data-active="false"
+              data-icon="true"
+              data-key="inactive"
+            >
+              <span class="tab-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="5" x="2" y="3" rx="1"></rect>
+                  <path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"></path>
+                  <path d="M10 12h4"></path></svg
+              ></span>
+              <span class="tab-label">Inactive</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              class="tab"
+              aria-selected="false"
+              aria-label="Other"
+              title="Other"
+              data-active="false"
+              data-icon="true"
+              data-key="other"
+            >
+              <span class="tab-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="1"></circle>
+                  <circle cx="19" cy="12" r="1"></circle>
+                  <circle cx="5" cy="12" r="1"></circle></svg
+              ></span>
+              <span class="tab-label">Other</span>
+            </button>
+          </div>
+          <input
+            type="search"
+            id="repo-search"
+            class="search-input"
+            placeholder="Search repositories…"
+            aria-label="Search repositories"
+            value=""
+          />
+        </div>
+        <p id="repos-status">Loading repositories from GitHub…</p>
+        <div id="repos-results"></div>
+        <p style="margin-top: 1.8rem; font-family: var(--mono); font-size: 0.86rem">
+          <a href="https://github.com/syedtaha22">Full profile on GitHub →</a>
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        © 2026 Syed Taha. Built with plain HTML, CSS and JavaScript.
+        <a href="https://github.com/syedtaha22/personal-website">source</a>.
+      </div>
+    </footer>
+  </body>
+</html>

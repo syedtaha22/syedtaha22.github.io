@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The blog is a separate site with its own sitemap, listed in robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://syedtaha22.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://syedtaha22.github.io/projects/</loc>
+  </url>
+  <url>
+    <loc>https://syedtaha22.github.io/meristats/</loc>
+  </url>
+</urlset>

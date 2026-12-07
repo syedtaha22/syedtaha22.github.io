@@ -1,22 +1,37 @@
 # [syedtaha22.github.io](https://syedtaha22.github.io)
 
-Source for my personal website. Built with Next.js (App Router, static export) and plain CSS, hosted on GitHub Pages.
+Source for my personal website. Plain HTML, CSS and JavaScript, hosted on GitHub Pages.
 
 ## Layout
 
-- `app/`: routes (`/`, `/projects`) and `globals.css`
-- `components/`: `Navbar`, `Tabs`, `ProjectCarousel`, `RepoList` and other UI
-- `lib/`: project and CV data
-- `public/`: images, fonts, favicons, CV PDF and `robots.txt`
+```
+.
+├── css
+│   └── style.css
+├── favicons/
+├── fonts
+│   ├── FONTS.md
+│   ├── IBMPlexMono-LICENSE.txt
+│   ├── IBMPlexMono-Regular.woff2
+│   └── InstrumentSans.woff2
+├── images/
+├── js
+│   ├── carousel.js
+│   ├── not-found.js
+│   ├── repos.js
+│   └── theme.js
+├── projects
+│   └── index.html
+├── 404.html
+├── cv.pdf
+├── index.html
+├── README.md
+├── robots.txt
+└── sitemap.xml
+```
 
 ## Development
 
 ```
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # static site written to out/
+python3 -m http.server 3000    # http://localhost:3000
 ```
-
-## Deploying
-
-Pushes to `main` build and publish `out/` through `.github/workflows/deploy.yml`. In the repo settings, Pages must use "GitHub Actions" as its source.

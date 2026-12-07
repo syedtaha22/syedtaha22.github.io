@@ -1,7 +1,3 @@
-/* =========================================================================
-   Syed Taha - stylesheet v2
-   One typeface (Instrument Sans), one mono for meta, wide layout.
-   ========================================================================= */
 
 @font-face {
   font-family: "Instrument Sans";
@@ -634,8 +630,6 @@ section + section, .block + .block {
   text-align: center;
 }
 /* The 404 page has no footer and no header. */
-body:has(.not-found) .site-footer,
-body:has(.not-found) .top-bar { display: none; }
 
 /* The 404 page fills the window and centers its content, horizontally and vertically. It is
    fixed, so it takes no space in the page and cannot make the page scroll. */
