@@ -15,15 +15,14 @@ type Props = {
   tabs: TabItem[];
   active: string;
   onChange: (key: string) => void;
-  id?: string;
 };
 
 /** Pill-style filter tabs with a sliding indicator behind the active one. */
-export default function Tabs({ tabs, active, onChange, id }: Props) {
+export default function Tabs({ tabs, active, onChange }: Props) {
   const { ref, style } = useSlidingIndicator<HTMLDivElement>(active);
 
   return (
-    <div className="tabs" id={id} role="tablist" ref={ref}>
+    <div className="tabs" role="tablist" ref={ref}>
       <span className="tab-indicator" aria-hidden="true" style={style} />
       {tabs.map((tab) => {
         const isActive = tab.key === active;

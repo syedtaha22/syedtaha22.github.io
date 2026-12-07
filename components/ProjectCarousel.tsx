@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { Project } from "@/lib/projects";
 
@@ -11,14 +10,6 @@ const pad = (n: number) => String(n).padStart(2, "0");
 function Slide({ project, index, total, clone }: { project: Project; index: number; total: number; clone?: boolean }) {
   const { title, meta, body, link } = project;
   const label = `${pad(index + 1)} / ${pad(total)}`;
-  const external = link && /^https?:/.test(link.href);
-  const linkEl =
-    link &&
-    (external ? (
-      <a href={link.href}>{link.label}</a>
-    ) : (
-      <Link href={link.href}>{link.label}</Link>
-    ));
 
   return (
     <article
@@ -31,7 +22,11 @@ function Slide({ project, index, total, clone }: { project: Project; index: numb
         <h3>{title}</h3>
         <p className="slide-meta">{meta}</p>
         <p>{body}</p>
-        {linkEl && <p className="links">{linkEl}</p>}
+        {link && (
+          <p className="links">
+            <a href={link.href}>{link.label}</a>
+          </p>
+        )}
       </div>
     </article>
   );
@@ -96,7 +91,7 @@ export default function ProjectCarousel({ projects }: { projects: Project[] }) {
       root.style.height = `${Math.max(...real.map((s) => s.offsetHeight))}px`;
     };
     measure();
-    // Slide heights change with viewport width, image loads, and font loads.
+    // Slide heights change with viewport width and font loads.
     const observer = new ResizeObserver(measure);
     real.forEach((s) => observer.observe(s));
     return () => observer.disconnect();
@@ -126,7 +121,6 @@ export default function ProjectCarousel({ projects }: { projects: Project[] }) {
     >
       <div
         className="project-carousel"
-        id="project-carousel"
         ref={rootRef}
         tabIndex={0}
         aria-roledescription="carousel"
@@ -138,7 +132,6 @@ export default function ProjectCarousel({ projects }: { projects: Project[] }) {
       >
         <div
           className="carousel-track"
-          id="carousel-track"
           ref={trackRef}
           style={{
             transform: `translateX(-${pos * 100}%)`,
@@ -163,17 +156,17 @@ export default function ProjectCarousel({ projects }: { projects: Project[] }) {
         </div>
       </div>
 
-      <button className="carousel-nav prev" id="carousel-prev" type="button" aria-label="Previous project" onClick={() => manual(-1)}>
+      <button className="carousel-nav prev" type="button" aria-label="Previous project" onClick={() => manual(-1)}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M15 18l-6-6 6-6" />
         </svg>
       </button>
-      <button className="carousel-nav next" id="carousel-next" type="button" aria-label="Next project" onClick={() => manual(1)}>
+      <button className="carousel-nav next" type="button" aria-label="Next project" onClick={() => manual(1)}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M9 18l6-6-6-6" />
         </svg>
       </button>
-      <div className="carousel-dots" id="carousel-dots">
+      <div className="carousel-dots">
         {projects.map((p, i) => (
           <button
             key={p.title}

@@ -23,7 +23,6 @@ import type { TabItem } from "@/components/Tabs";
  */
 
 const USERNAME = "syedtaha22";
-const EXCLUDE = new Set<string>(); // repo names to hide, if ever needed
 const SIX_MONTHS_MS = 1000 * 60 * 60 * 24 * 30 * 6;
 
 const LANG_COLORS: Record<string, string> = {
@@ -104,7 +103,7 @@ export default function RepoList() {
         const now = Date.now();
         setRepos(
           data
-            .filter((r) => !r.fork && !r.archived && !EXCLUDE.has(r.name))
+            .filter((r) => !r.fork && !r.archived)
             .sort((a, b) => new Date(b.pushed_at).getTime() - new Date(a.pushed_at).getTime())
             .map((r) => ({ ...r, bucket: classify(r, now), ago: timeAgo(r.pushed_at, now) }))
         );
@@ -154,7 +153,7 @@ export default function RepoList() {
   return (
     <>
       <div className="repo-controls">
-        <Tabs id="repo-tabs" tabs={tabs} active={tab} onChange={setTab} />
+        <Tabs tabs={tabs} active={tab} onChange={setTab} />
         <input
           type="search"
           id="repo-search"
@@ -168,14 +167,14 @@ export default function RepoList() {
 
       <p id="repos-status">{status}</p>
       {repos && visible.length > 0 && (
-        <div className="repo-grid" id="repos-grid">
+        <div className="repo-grid">
           {visible.map((r) => (
             <RepoCard key={r.name} repo={r} />
           ))}
         </div>
       )}
       {repos && visible.length === 0 && (
-        <p id="repos-empty" className="prose">
+        <p className="prose">
           No repositories match here.
         </p>
       )}

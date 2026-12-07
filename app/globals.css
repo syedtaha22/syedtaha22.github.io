@@ -301,40 +301,6 @@ section + section, .block + .block {
 }
 .facts dd { margin: 0; font-size: 0.98rem; color: var(--ink-soft); }
 
-/* ---------------------------------------------------------------- focus area cards */
-
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
-  gap: 1.1rem;
-}
-.focus-card {
-  background: var(--card);
-  border: 1px solid var(--rule);
-  border-radius: 1rem;
-  padding: 1.5rem 1.6rem;
-}
-.focus-card h3 { font-size: 1.02rem; margin-bottom: 0.5rem; }
-.focus-card p { font-size: 0.93rem; margin: 0; }
-
-/* ---------------------------------------------------------------- project list (plain, no table) */
-
-.project-list { display: flex; flex-direction: column; }
-.project-row {
-  display: grid;
-  grid-template-columns: 1.1fr 1.9fr;
-  gap: 2rem;
-  padding: 1.9rem 0;
-  border-top: 1px solid var(--rule-soft);
-}
-.project-row:first-child { border-top: none; padding-top: 0; }
-.project-row h3 { font-size: 1.2rem; }
-.project-row .desc { color: var(--ink-soft); }
-.project-row .links { margin-top: 0.6rem; font-family: var(--mono); font-size: 0.85rem; }
-@media (max-width: 720px) {
-  .project-row { grid-template-columns: 1fr; gap: 0.5rem; }
-}
-
 /* ---------------------------------------------------------------- project carousel */
 
 .carousel-wrap {
