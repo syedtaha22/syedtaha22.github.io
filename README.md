@@ -4,9 +4,9 @@ Source for my personal website. Built with Next.js (App Router, static export) a
 
 ## Layout
 
-- `app/`: routes (`/`, `/projects`, `/meridian`) and `globals.css`
-- `components/`: `Navbar`, `Tabs`, `ProjectCarousel`, `RepoList`, the chess board and other UI
-- `lib/`: project and CV data, markdown rendering
+- `app/`: routes (`/`, `/projects`) and `globals.css`
+- `components/`: `Navbar`, `Tabs`, `ProjectCarousel`, `RepoList` and other UI
+- `lib/`: project and CV data
 - `public/`: images, fonts, favicons, CV PDF and `robots.txt`
 
 ## Development

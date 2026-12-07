@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${BASE}/` },
     { url: `${BASE}/projects/` },
-    { url: `${BASE}/meridian/` },
     { url: `${BASE}/meristats/` },
   ];
 }

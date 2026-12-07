@@ -6,13 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "test": "vitest run --config components/chess/vitest.config.ts",
-    "build:pieces": "node components/chess/scripts/build-piece-sprite.mjs"
+    "lint": "eslint"
   },
   "dependencies": {
-    "marked": "^18.0.14",
-    "marked-footnote": "^1.4.0",
     "next": "16.3.7",
     "react": "19.2.8",
     "react-dom": "19.2.8"
@@ -21,11 +17,8 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^5.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.3.7",
-    "jsdom": "^25.0.0",
-    "typescript": "^5",
-    "vitest": "^4.1.11"
+    "typescript": "^5"
   }
 }

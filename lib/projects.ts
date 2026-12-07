@@ -10,7 +10,7 @@ export const PROJECTS: Project[] = [
     title: "Meridian",
     meta: "C++",
     body: "An optimized successor to Horizon, a chess engine I wrote back in 2024, rebuilt as a UCI engine in C++20 with bitboards and magic move generation, a pruned alpha-beta search, and a neural network evaluation trained on 38.7 million positions. It plays at about 2930 Elo on Stockfish's UCI_Elo scale at one second per move, up from about 1130 for Horizon, and searches 4.2 million nodes per second on one core.",
-    link: { href: "/meridian/", label: "Play it →" },
+    link: { href: "https://lichess.org/@/ce_meridian", label: "Play it on Lichess →" },
   },
   {
     title: "Othello AI with MCTS and CNNs",
