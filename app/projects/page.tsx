@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import ProjectCarousel from "@/components/ProjectCarousel";
 import RepoList from "@/components/RepoList";
 import { PROJECTS } from "@/lib/projects";
@@ -29,7 +28,7 @@ export default function ProjectsPage() {
         <p className="prose">
           A mix of research and personal work, mostly around systems programming, machine learning,
           and high-performance computing. Write-ups for some of these live on the{" "}
-          <Link href="/blog/">blog</Link>.
+          <a href="/blog/">blog</a>.
         </p>
       </section>
 

@@ -3,3 +3,4 @@ Disallow: /private/
 Disallow: /temp/
 
 Sitemap: https://syedtaha22.github.io/sitemap.xml
+Sitemap: https://syedtaha22.github.io/blog/sitemap.xml

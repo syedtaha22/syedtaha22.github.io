@@ -23,10 +23,10 @@ export const metadata: Metadata = {
 // site to point the board at it.
 const API_BASE_URL = process.env.NEXT_PUBLIC_CHESS_API_URL ?? "http://localhost:8080";
 
-export default async function ChessPage() {
-  // The description is markdown, so that its citations are footnotes like the ones in a post.
+export default function ChessPage() {
+  // The description is markdown, so that its citations can be footnotes.
   const source = fs.readFileSync(path.join(process.cwd(), "app/meridian/about.md"), "utf-8");
-  const { html: about } = await renderMarkdown(source);
+  const { html: about } = renderMarkdown(source);
 
   return (
     <main>

@@ -85,7 +85,7 @@ export default function HomePage() {
               a Software Engineering Fellow at{" "}
               <a href="https://www.headstarter.co/">Headstarter AI</a>. Outside of coursework I do
               photography, 3D work in Blender, and some informal tutoring. I write about the
-              technical side of things on the <Link href="/blog/">blog</Link>.
+              technical side of things on the <a href="/blog/">blog</a>.
             </p>
           </div>
         </div>

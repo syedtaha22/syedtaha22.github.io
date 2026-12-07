@@ -11,7 +11,7 @@ import { useSlidingIndicator } from "@/hooks/useSlidingIndicator";
 const LINKS = [
   { href: "/", label: "Home", Icon: HomeIcon },
   { href: "/projects/", label: "Projects", Icon: ProjectsIcon },
-  { href: "/blog/", label: "Blog", Icon: BlogIcon },
+  { href: "/blog/", label: "Blog", Icon: BlogIcon, external: true },
   { href: "/meridian/", label: "Meridian", Icon: MeridianMark },
 ];
 
@@ -126,10 +126,11 @@ export default function Navbar() {
       <span className="nav-shadow" aria-hidden="true" />
       <span className="nav-glass nav-cutout" aria-hidden="true" />
       <span className="nav-indicator nav-cutout" aria-hidden="true" style={pillStyle} />
-      {LINKS.map(({ href, label, Icon }) => {
+      {LINKS.map(({ href, label, Icon, external }) => {
         const active = href === current;
+        const Anchor = external ? "a" : Link;
         return (
-          <Link
+          <Anchor
             key={href}
             href={href}
             className={active ? "is-current" : undefined}
@@ -142,7 +143,7 @@ export default function Navbar() {
             <span className="nav-icon" aria-hidden="true">
               <Icon />
             </span>
-          </Link>
+          </Anchor>
         );
       })}
     </nav>
